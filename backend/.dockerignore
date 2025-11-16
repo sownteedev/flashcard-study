@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+README.md
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+chroma_db/*
+!chroma_db/.gitkeep
+*.log
+.DS_Store
+
